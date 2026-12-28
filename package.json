@@ -1,0 +1,13 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/world.js --bundle --minify --format=esm --target=es2020 --loader:.webp=binary --loader:.png=binary --outfile=world.js",
+    "dev": "esbuild --servedir=. --serve=127.0.0.1:4190"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}
